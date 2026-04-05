@@ -15,8 +15,8 @@ A prototype frontend for a school canteen ordering system built with **Next.js 1
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/school-canteen.git
-cd school-canteen
+git clone https://github.com/KartikeyaGuleria/School-Canteen.git
+cd School-Canteen
 
 # Install dependencies
 npm install

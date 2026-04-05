@@ -19,7 +19,7 @@ export default function StudentDetailPage() {
   
   // We need to access useOrderStore just to ensure the orders effect dependencies trigger updates correctly 
   // since order history data logic is bound to the latest student state refreshed inside orderStore
-  useOrderStore((state: any) => state.orders);
+  useOrderStore((state) => state.orders);
 
   useEffect(() => {
     if (id) {
